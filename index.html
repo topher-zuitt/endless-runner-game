@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic Page Settings -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the browser tab title here. -->
+    <title>Filipino Employee Runner</title>
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph title here. -->
+    <meta property="og:title" content="Filipino Employee Runner">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph description here. -->
+    <meta property="og:description"
+        content="Help a Filipino employee survive the chaotic city traffic! Jump over cars and buses in this endless runner game.">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Replace with your public game URL. -->
+    <meta property="og:url" content="https://example.com/filipino-employee-runner">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Replace with your public preview image URL. -->
+    <meta property="og:image" content="https://example.com/filipino-employee-runner-preview.png">
+
+    <meta property="og:type" content="website">
+
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Game Container -->
+    <main class="game-container">
+
+        <!-- Game Header -->
+        <header class="game-header">
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the main displayed game title here. -->
+            <h1 id="gameTitle">🇵🇭 Filipino Employee Runner</h1>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description here. -->
+            <p id="gameDescription">
+                Survive the chaotic streets of the Philippines!
+                Help an ordinary Filipino employee rush through
+                heavy city traffic, avoid cars and buses, and
+                overcome the daily struggle of commuting to work.
+            </p>
+
+        </header>
+
+        <!-- Game Information / Scoreboard -->
+        <section class="game-info">
+
+            <div class="score-box">
+                <span>🏆 Score</span>
+                <span id="scoreDisplay">0</span>
+            </div>
+
+            <div class="high-score-box">
+                <span>⭐ High Score</span>
+                <span id="highScoreDisplay">0</span>
+            </div>
+
+        </section>
+
+        <!-- Main Game Area -->
+        <section class="game-area">
+
+            <!-- HTML5 Canvas: Logical Resolution 960 x 450 -->
+            <canvas
+                id="gameCanvas"
+                width="960"
+                height="450"
+                aria-label="Filipino Employee Runner game area">
+                Your browser does not support HTML5 Canvas.
+            </canvas>
+
+            <!-- Game Start / Game Over Overlay -->
+            <div id="gameOverlay" class="game-overlay">
+
+                <div class="overlay-content">
+
+                    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over heading here. -->
+                    <h2 id="overlayTitle">Filipino Employee Runner</h2>
+
+                    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over message here. -->
+                    <p id="overlayMessage">
+                        The city traffic is waiting!
+                        Are you ready to survive the daily commute?
+                    </p>
+
+                    <!-- Start / Restart Button -->
+                    <button
+                        id="startButton"
+                        type="button"
+                        data-start-text="Start Game"
+                        data-restart-text="Restart Game">
+                        Start Game
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Asset Loading Status -->
+        <div id="assetStatus" class="asset-status" aria-live="polite">
+            Loading game...
+        </div>
+
+        <!-- Gameplay Instructions -->
+        <section class="instructions">
+
+            <h2>🎮 How to Play</h2>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the gameplay instructions here. -->
+            <p id="gameInstructions">
+                Help the Filipino employee survive the busy streets!
+
+                <br><br>
+
+                <strong>Jump Controls:</strong>
+
+                <br>
+
+                ⌨️ Press <strong>SPACE</strong> or
+                <strong>ARROW UP</strong> to jump.
+
+                <br>
+
+                🖱️ Click anywhere on the game area to jump.
+
+                <br>
+
+                📱 Tap the game area on your mobile device to jump.
+
+                <br><br>
+
+                <strong>Objective:</strong>
+
+                <br>
+
+                Avoid incoming cars and buses.
+                Keep running as long as possible,
+                earn points, and beat your highest score!
+
+                <br><br>
+
+                <strong>Tip:</strong> Watch out for traffic
+                and time your jumps carefully!
+            </p>
+
+        </section>
+
+        <!-- Game Theme Information -->
+        <section class="game-theme">
+
+            <h2>🏙️ The Daily Filipino Commute</h2>
+
+            <p>
+                Experience the everyday struggle of a Filipino employee
+                navigating a busy city filled with traffic congestion,
+                towering buildings, smoke, pollution, and red traffic lights.
+            </p>
+
+            <p>
+                Watch out for cars and buses while running through
+                the colorful streets of the city!
+            </p>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="game-footer">
+
+            <p>
+                🇵🇭 Filipino Employee Runner
+                <br>
+                Survive the Traffic. Reach Your Destination!
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- Link to External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
