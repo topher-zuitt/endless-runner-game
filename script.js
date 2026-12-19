@@ -268,7 +268,7 @@ const CONFIG = {
     debug: {
 
         // Enable or disable collision outlines.
-        showHitboxes: true,
+        showHitboxes: false,
 
         // Runner hitbox outline color.
         runnerHitboxColor: "#00FF00",
